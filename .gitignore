@@ -1,0 +1,22 @@
+# Ambiente virtual (raiz e backend)
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

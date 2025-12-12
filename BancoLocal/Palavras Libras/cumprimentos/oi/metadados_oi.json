@@ -1,0 +1,16 @@
+{
+  "palavra": "oi",
+  "categoria": "cumprimentos",
+  "descricao": "",
+  "criada_em": "2025-12-12T15:02:56.424309",
+  "ultima_atualizacao": "2025-12-12T15:02:56.447764",
+  "videos": [
+    {
+      "numero": 1,
+      "arquivo": "oi_01.mp4",
+      "data_gravacao": "2025-12-12T15:02:56.447764",
+      "duracao": 5
+    }
+  ],
+  "total_videos": 1
+}
